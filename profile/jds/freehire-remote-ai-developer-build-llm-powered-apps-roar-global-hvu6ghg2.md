@@ -2,7 +2,7 @@
 
 Posted: 2026-08-17
 Location: Cebu City, Central Visayas · Work mode: remote
-Apply (source): https://www.jobleads.com/ph/job/remote-ai-developer-build-llm-powered-apps--cebu-city--e6d3cffb322d949e547e48a13fa6cc4fa?utm_source=freehire.me
+Apply (source): 
 freehire page: https://freehire.me/jobs/remote-ai-developer-build-llm-powered-apps-roar-global-hvu6ghg2
 
 Roar Apex is seeking an AI Developer to design, build, and deploy AI-powered applications leveraging LLMs and related technologies. You will work to create practical AI solutions, integrate with internal systems and third-party APIs, and continuously improve model performance.

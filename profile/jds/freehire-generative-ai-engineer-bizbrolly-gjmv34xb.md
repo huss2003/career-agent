@@ -2,7 +2,7 @@
 
 Posted: 2026-11-23
 Location: Noida; Pune · Work mode: onsite
-Apply (source): https://www.naukri.com/job-listings-generative-ai-engineer-bizbrolly-noida-pune-4-to-8-years-231126915481?utm_source=freehire.me
+Apply (source): 
 freehire page: https://freehire.me/jobs/generative-ai-engineer-bizbrolly-gjmv34xb
 
 **Role Summary**  

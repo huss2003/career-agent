@@ -2,7 +2,7 @@
 
 Posted: 2026-11-23
 Location: Hyderabad; Pune; Bengaluru · Work mode: hybrid
-Apply (source): https://www.naukri.com/job-listings-full-stack-ai-engineer-genai-agentic-ai-zensar-hyderabad-pune-bengaluru-5-to-10-years-231126006781?utm_source=freehire.me
+Apply (source): 
 freehire page: https://freehire.me/jobs/full-stack-ai-engineer-genai-agentic-ai-zensar-h2tnpiki
 
 Full Stack & GenAI Engineer Experience: 5+ years Primary Skills: React | TypeScript | Vite | .NET / Node.js / Python | APIs | GenAI Good to Have: Power Platform | RAG | AI Agents | MCP

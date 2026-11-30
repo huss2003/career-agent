@@ -2,7 +2,7 @@
 
 Posted: 2026-11-23
 Location: India · Work mode: remote
-Apply (source): https://www.foundit.in/job/fullstack-software-engineer-remote-joblet-ai-india-69894947?utm_source=freehire.me
+Apply (source): 
 freehire page: https://freehire.me/jobs/fullstack-software-engineer-remote-joblet-ai-uvajrzof
 
 - **RoleTitle**: Fullstack Software Engineer (Remote)

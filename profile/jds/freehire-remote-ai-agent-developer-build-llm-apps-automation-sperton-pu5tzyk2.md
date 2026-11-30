@@ -2,7 +2,7 @@
 
 Posted: 2026-10-21
 Location: Karachi Division, Sindh · Work mode: remote
-Apply (source): https://www.jobleads.com/pk/job/remote-ai-agent-developer-build-llm-apps-automation--karachi-division--e192683a355318fce8f8008b0344fc325?utm_source=freehire.me
+Apply (source): 
 freehire page: https://freehire.me/jobs/remote-ai-agent-developer-build-llm-apps-automation-sperton-pu5tzyk2
 
 Sperton Global is seeking a developer to build AI-powered applications for its platforms and clients. You will connect LLMs to APIs, databases, and business systems to deliver agent workflows that automate real work in production.

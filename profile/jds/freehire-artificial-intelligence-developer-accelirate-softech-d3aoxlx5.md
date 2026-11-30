@@ -2,7 +2,7 @@
 
 Posted: 2026-11-23
 Location: Pune · Work mode: onsite
-Apply (source): https://www.naukri.com/job-listings-artificial-intelligence-developer-accelirate-softech-pune-3-to-7-years-231126023175?utm_source=freehire.me
+Apply (source): 
 freehire page: https://freehire.me/jobs/artificial-intelligence-developer-accelirate-softech-d3aoxlx5
 
 Job Title: AI Developer  

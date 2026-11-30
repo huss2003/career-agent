@@ -2,7 +2,7 @@
 
 Posted: 2026-11-23
 Location: Pune, India · Work mode: onsite
-Apply (source): https://generac.wd5.myworkdayjobs.com/ExternalCareers/job/Pune-India/AI-Engineer-II---Supply-Chain_JR18602?utm_source=freehire.me
+Apply (source): 
 freehire page: https://freehire.me/jobs/ai-engineer-ii-supply-chain-generac-iawcaddb
 
 # **We believe power is a promise - a shared commitment to be there for others when it matters most.**

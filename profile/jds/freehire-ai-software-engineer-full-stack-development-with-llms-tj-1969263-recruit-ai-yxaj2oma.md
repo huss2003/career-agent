@@ -2,7 +2,7 @@
 
 Posted: 2026-11-23
 Location: , · Work mode: remote
-Apply (source): https://www.jobleads.com/pk/job/ai-software-engineer-full-stack-development-with-llms-tj-1969263--pakistan--e6468b9e8af4e05d77963961c58f8d27c?utm_source=freehire.me
+Apply (source): 
 freehire page: https://freehire.me/jobs/ai-software-engineer-full-stack-development-with-llms-tj-1969263-recruit-ai-yxaj2oma
 
 Spring Digital is seeking an AI Software Engineer for remote, full-stack development with a focus on LLM integration and creative AI workflows. The role emphasizes autonomous work within a distributed global environment and collaboration with international clients.
