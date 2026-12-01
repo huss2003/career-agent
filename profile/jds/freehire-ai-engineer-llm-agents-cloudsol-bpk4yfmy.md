@@ -2,7 +2,7 @@
 
 Posted: 2026-10-21
 Location: Lahore, Punjab · Work mode: remote
-Apply (source): https://www.jobleads.com/pk/job/ai-engineer-llm-agents--lahore--e6a4940f8b941c21ffa700a2a4c6ee539?utm_source=freehire.me
+Apply (source): 
 freehire page: https://freehire.me/jobs/ai-engineer-llm-agents-cloudsol-bpk4yfmy
 
 CloudSol is hiring to design and ship production-ready LLM systems, including chatbots, RAG pipelines, and autonomous agents for global clients. This full-time role offers remote work from Lahore, Pakistan, with ownership from discovery through deployment.
