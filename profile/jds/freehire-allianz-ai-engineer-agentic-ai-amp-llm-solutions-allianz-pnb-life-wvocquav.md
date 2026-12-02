@@ -131,4 +131,4 @@ We therefore welcome applications regardless of ethnicity or cultural background
 
 (ref:hirist.tech)
 
-Skills tagged by freehire: agentic-ai, ai, ai-enablement, api, assembly, automation, aws, aws-bedrock, azure, bicep, ci-cd, cloud, cmdb, event-driven-architecture, finops, gdpr, infrastructure-as-code, itsm, langchain, langgraph, llm, machine-learning, networking, observability, prompt-engineering, python, rag, rbac, semantic-kernel, servicenow, solution-design, terraform, unity, vector-databases, zero-trust
+Skills tagged by freehire: agentic-ai, ai, ai-enablement, api, assembly, automation, aws, aws-bedrock, azure, bicep, ci-cd, cloud, cmdb, event-driven-architecture, finops, gdpr, infrastructure-as-code, itsm, langchain, langgraph, llm, machine-learning, networking, observability, prompt-engineering, python, rag, rbac, semantic-kernel, servicenow, solution-design, terraform, unity, user-acceptance-testing, vector-databases, zero-trust

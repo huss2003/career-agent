@@ -105,4 +105,4 @@ Performance, Security & Quality
 - Familiarity with CI/CD pipelines, automated testing, and production deployment best practices.
 - Experience implementing fallback strategies, retries, and graceful degradation for AI/LLM services.
 
-Skills tagged by freehire: agentic-ai, ai, analytics, api, api-design, ci-cd, cloud, conversational-ai, docker, embeddings, grpc, kubernetes, langchain, langgraph, llm, machine-learning, nodejs, observability, postgresql, prompt-engineering, python, redis, secure-coding, serverless, test-automation, vector-databases
+Skills tagged by freehire: agentic-ai, ai, analytics, api, api-design, ci-cd, cloud, conversational-ai, disaster-recovery, docker, embeddings, grpc, kubernetes, langchain, langgraph, llm, machine-learning, nodejs, observability, postgresql, prompt-engineering, python, redis, secure-coding, serverless, test-automation, vector-databases

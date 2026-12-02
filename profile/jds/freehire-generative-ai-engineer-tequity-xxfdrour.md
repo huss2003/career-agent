@@ -32,4 +32,4 @@ We are looking for a Junior Generative AI Engineer with strong Python fundamenta
 - Exposure to vector databases, LLM integrations and production AI applications.
 - Familiarity with AI coding assistants such as Cursor or Codex.
 
-Skills tagged by freehire: agentic-ai, ai, api, cloud, embeddings, gcp, generative-ai, langchain, langfuse, langgraph, llm, observability, python, rag, vector-databases
+Skills tagged by freehire: agentic-ai, ai, api, cloud, embeddings, gcp, generative-ai, google-adk, langchain, langfuse, langgraph, llm, observability, python, rag, vector-databases

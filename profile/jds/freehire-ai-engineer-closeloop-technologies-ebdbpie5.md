@@ -55,4 +55,4 @@ You will work closely with the Director of AI Transformation, cross-functional b
 - Experience working in cybersecurity or GRC environments.
 - Experience evaluating how security context shapes AI deployment decisions in an enterprise setting.
 
-Skills tagged by freehire: agentic-ai, ai, ai-enablement, anthropic, api, claude-code, cybersecurity, langchain, langgraph, langsmith, prompt-engineering
+Skills tagged by freehire: agentic-ai, ai, ai-enablement, anthropic, api, claude-code, cybersecurity, langchain, langgraph, langsmith, microsoft-365, prompt-engineering

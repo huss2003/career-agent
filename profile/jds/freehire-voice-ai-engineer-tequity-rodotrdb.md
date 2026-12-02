@@ -36,4 +36,4 @@ We're looking for a Software Engineer - Voice AI to build and scale real-time co
 - Exposure to Go, React, Next.js, Kubernetes, and LLM evaluation.
 - Knowledge of HIPAA, SOC 2, or other data security and compliance standards.
 
-Skills tagged by freehire: agentic-ai, ai, api, aws, ci-cd, cloud, conversational-ai, docker, event-driven-architecture, hipaa, kubernetes, llm, machine-learning, nextjs, openai, python, react, soc-2, webrtc, websockets
+Skills tagged by freehire: agentic-ai, ai, api, aws, ci-cd, cloud, conversational-ai, docker, event-driven-architecture, hipaa, kubernetes, llm, machine-learning, nextjs, openai, python, react, soc-2, twilio, webrtc, websockets
