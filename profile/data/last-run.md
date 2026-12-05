@@ -1,6 +1,6 @@
-# Job agent run — 2026-12-04 01:41 UTC
+# Job agent run — 2026-12-05 08:26 UTC
 
-**0 of 20** jobs scored 4+ with a passing CV today · this run: 120 evaluated, 0 qualified · run cost $0.00 · today $0.00 of $5 · stopped: evaluation cap (120)
+**0 of 20** jobs scored 4+ with a passing CV today · this run: 0 evaluated, 0 qualified · run cost $0.00 · today $0.00 of $5 · stopped: morning deadline
 
 | Score | Role — Company | Where | Apply | Kit | ATS |
 |---|---|---|---|---|---|

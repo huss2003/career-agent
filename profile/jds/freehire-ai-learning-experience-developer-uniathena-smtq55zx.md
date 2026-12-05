@@ -43,4 +43,4 @@ Conceptualise, design and develop AI-powered interactive learning experiences, t
 - Graduates from Motion Design, Animation, Multimedia, Visual Communication, Product Design, Interaction Design, Game Design, Computer Science, Engineering or related disciplines.
 - Candidates with strong personal projects, creative portfolios and demonstrated practical capabilities may also be considered irrespective of their academic background.
 
-Skills tagged by freehire: ai, chatgpt, css, generative-ai, html, interaction-design, javascript, motion-design, threejs, webgl
+Skills tagged by freehire: ai, chatgpt, css, generative-ai, html, instructional-design, interaction-design, javascript, motion-design, threejs, webgl
