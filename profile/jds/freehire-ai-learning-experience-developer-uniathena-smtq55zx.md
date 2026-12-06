@@ -1,4 +1,4 @@
-# AI Learning Experience Developer — UniAthena
+# AI Learning Experience - Designer — UniAthena
 
 Posted: 2026-12-01
 Location: Pune, MH, India · Work mode: not stated
