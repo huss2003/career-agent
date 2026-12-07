@@ -142,4 +142,4 @@ Tooling & Workflow:
 
 <!--THE END-->
 
-Skills tagged by freehire: accessibility, agile, ai, angular, api, chatgpt, ci-cd, claude-code, cli, css, cypress, generative-engine-optimization, git, github, github-copilot, java, json, playwright, react, rest, rxjs, scrum, scss, seo, spring, technical-seo, typescript, user-research, version-control, vue
+Skills tagged by freehire: accessibility, agile, ai, angular, api, chatgpt, ci-cd, claude-code, cli, css, cursor, cypress, generative-engine-optimization, git, github, github-copilot, java, json, playwright, react, rest, rxjs, scrum, scss, seo, spring, technical-seo, typescript, user-research, version-control, vue

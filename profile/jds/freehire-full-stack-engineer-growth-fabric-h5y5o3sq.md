@@ -76,4 +76,4 @@ As our Growth Engineer, your primary responsibilities include:
 
 ##### *The national pay range for this role is $100,000.00 – $130,000.00 per year. Actual compensation will be determined by factors such as the candidate's geographic market, experience, skills, and qualifications. This role is also eligible for a target annual bonus and Fabric's Canadian employee benefits. If your compensation requirement is greater than our posted range, please still consider applying; a determination can be made based on unique qualifications. Expected compensation ranges for this role may change over time.*
 
-Skills tagged by freehire: ab-testing, ai, analytics, api, claude-code, django, github, github-copilot, google-ads, hipaa, javascript, nextjs, python, react, soc-2, typescript
+Skills tagged by freehire: ab-testing, ai, analytics, api, claude-code, cursor, django, github, github-copilot, google-ads, hipaa, javascript, nextjs, python, react, soc-2, typescript
