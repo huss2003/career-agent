@@ -52,4 +52,4 @@ Ideal Candidate
 
 A hands-on engineer who has developed and deployed real-world GenAI applications, particularly using Python, LLMs, RAG, and AI frameworks, rather than having only theoretical knowledge or experience using AI tools.
 
-Skills tagged by freehire: agentic-ai, ai, api, aws, azure, chromadb, ci-cd, cloud, deep-learning, docker, embeddings, faiss, fastapi, flask, gcp, generative-ai, huggingface, kubernetes, langchain, langgraph, llm, machine-learning, openai, pinecone, prompt-engineering, python, rag, rest, semantic-search, vector-databases, weaviate
+Skills tagged by freehire: agentic-ai, ai, api, aws, azure, chromadb, ci-cd, cloud, deep-learning, docker, embeddings, faiss, fastapi, flask, gcp, generative-ai, huggingface, kubernetes, langchain, langgraph, llm, llm-evaluation, machine-learning, openai, pinecone, prompt-engineering, python, rag, rest, semantic-search, vector-databases, weaviate

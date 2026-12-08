@@ -96,4 +96,4 @@ Our products are a symbol of conscious consumption and sustainable elegance. We 
 
 **What Makes Us Special?** Gusti Leder stands for more than just the beauty of natural leather products. We actively support the principles of slow fashion by investing in transparent production and creating items that are durable and timeless. Our close and trusting collaboration with local producers allows us to maintain high standards of quality, responsible sourcing, and diversity across our team—and we warmly welcome applications from all qualified candidates.
 
-Skills tagged by freehire: ai, api, authentication, automation, claude-code, data-warehousing, ecommerce, erp, fastapi, flask, git, github, gitlab, json, klaviyo, laravel, linux, llm, mysql, openai, php, python, rest, shopify, webhooks, xml
+Skills tagged by freehire: ai, api, authentication, automation, claude-code, cursor, data-warehousing, ecommerce, erp, fastapi, flask, git, github, gitlab, json, klaviyo, laravel, linux, llm, mysql, openai, php, python, rest, shopify, webhooks, xml

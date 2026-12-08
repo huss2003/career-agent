@@ -80,4 +80,4 @@ Why Apply Through Jobgether?
 
 #LI-CL1
 
-Skills tagged by freehire: ai, api, authentication, automation, claude-code, cursor, data-warehousing, ecommerce, erp, fastapi, flask, gdpr, git, github, github-copilot, gitlab, json, klaviyo, laravel, linux, llm, mysql, openai, php, process-improvement, python, rest, shopify, system-integration, version-control, webhooks, xml
+Skills tagged by freehire: ai, api, authentication, automation, claude-code, cursor, data-warehousing, ecommerce, erp, fastapi, flask, gdpr, git, github, github-copilot, gitlab, json, klaviyo, laravel, linux, llm, mysql, openai, php, process-improvement, python, rest, shopify, system-integration, version-control, warehouse-management, webhooks, xml
