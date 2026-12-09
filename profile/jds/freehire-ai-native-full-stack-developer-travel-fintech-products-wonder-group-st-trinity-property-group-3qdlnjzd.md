@@ -43,4 +43,4 @@ Build the marketplace, booking and finance products behind Wedded Wonderland, wi
 
 This is a remote position.
 
-Skills tagged by freehire: ai, anthropic, api, aws, claude-code, fintech, gcp, llm, nextjs, nodejs, openai, postgresql, python, rdbms, react, stripe, supabase, typescript, vercel
+Skills tagged by freehire: ai, anthropic, api, aws, claude-code, cursor, fintech, gcp, llm, nextjs, nodejs, openai, postgresql, python, rdbms, react, stripe, supabase, typescript, vercel

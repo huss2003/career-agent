@@ -1,0 +1,10 @@
+# AI Developer Azure / Generative AI — Ambit Software
+
+Posted: 2026-12-08
+Location: Pune, Maharashtra · Work mode: not stated
+Apply (source): 
+freehire page: https://freehire.me/jobs/ai-developer-azure-generative-ai-ambit-software-pxl522gb
+
+Ambit Software in Pune seeks an AI Developer to build secure, scalable production-ready applications using Azure AI and Generative AI technologies. You will work on RAG solutions, AI agents, and LLM-powered business apps from concept to production. You will bring hands-on experience with Azure AI Foundry / OpenAI, RAG pipelines, embeddings and vector search, plus strong C#/.NET skills to deliver robust, enterprise-grade solutions. Qualifications Hands-on experience with Azure AI Foundry or Azure OpenAI.Experience building RAG and LLM-powered applications.Understanding of embeddings, vector search, and context management.Experience with Azure Cosmos DB vector search or similar.Strong development with C# / .NET / ASP.NET Core, REST APIs, and microservices.Familiarity with Python, Azure SDKs, Entra ID and Azure DevOps.Understanding of AI security, evaluation, observability and responsible AI.Strong problem-solving and communication skills.Responsibilities Build AI apps using Azure AI services.Develop RAG pipelines with document ingestion, embeddings, retrieval and context construction.Work with vector databases and knowledge stores.Create AI agents, workflows and enterprise copilots.Integrate AI solutions with APIs, databases, CRM, ERP and other systems.Apply prompt engineering, structured outputs, function calling, grounding and guardrails.Improve accuracy, performance, scalability and cost efficiency.Contribute to architecture, development, testing, deployment and monitoring.Collaborate with technical and business teams. .
+
+Skills tagged by freehire: agentic-ai, ai, api, azure, azure-devops, cosmos-db, crm, csharp, devops, dotnet, embeddings, entra-id, erp, generative-ai, llm, microservices, observability, openai, prompt-engineering, python, rag, rest, vector-databases, vector-search
