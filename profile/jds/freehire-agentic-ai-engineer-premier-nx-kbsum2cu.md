@@ -70,4 +70,4 @@ We are seeking a hands-on engineer with strong problem-solving abilities, practi
 - Professional growth and development opportunities.
 - Collaborative, inclusive, and performance-driven culture.
 
-Skills tagged by freehire: agentic-ai, ai, anthropic, api, autogen, automation, aws, azure, ci-cd, cloud, crewai, crm, data-science, docker, embeddings, erp, gcp, gemini, git, github, kubernetes, langchain, langfuse, langgraph, langsmith, llm, llm-evaluation, mcp, openai, pinecone, python, qdrant, rag, rest, semantic-kernel, sql, test-automation, vector-databases, vector-search, weaviate
+Skills tagged by freehire: agentic-ai, ai, anthropic, api, autogen, automation, aws, azure, ci-cd, cloud, crewai, crm, data-science, docker, embeddings, erp, gcp, gemini, git, github, kubernetes, langchain, langfuse, langgraph, langsmith, llm, llm-evaluation, mcp, openai, pinecone, python, qdrant, rag, rest, semantic-kernel, sql, test-automation, vector-databases, vector-search, weaviate, workflow-automation

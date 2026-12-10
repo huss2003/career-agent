@@ -1,0 +1,10 @@
+# Python Developer - LLM, RAG, GEN AI — Right Move Staffing Solutions Private Limited
+
+Posted: 2026-12-05
+Location: Pune, Maharashtra · Work mode: not stated
+Apply (source): 
+freehire page: https://freehire.me/jobs/python-developer-llm-rag-gen-ai-right-move-staffing-solutions-private-limited-wv4yjj2c
+
+The Opportunity This role is an excellent fit for you if you have a strong foundation in Python development and are eager to work with advanced technologies like LLM, RAG, and GEN AI. You will play a crucial role in enhancing the performance and capabilities of web applications while collaborating closely with other developers. Your Day-to-Day - Develop and maintain scalable web applications using Python and relevant frameworks. - Collaborate with front-end developers to ensure smooth integration of user-facing elements with server-side logic. - Implement data storage solutions with SQL and prioritize data integrity and security. - Leverage Azure cloud services for application deployment and management. - Utilize LLM, RAG, and GEN AI technologies to optimize application functionality and performance. - Engage in code reviews, testing, and debugging to deliver high-quality products. - Stay abreast of emerging technologies and industry trends for continuous process improvement. You'll Thrive Here If - You have solid experience in Python programming and its frameworks. - You're comfortable working with SQL databases and data management practices. - You have familiarity with cloud platforms, particularly Azure. - You understand front-end technologies such as React.js. - You possess knowledge of LLM, RAG, and GEN AI concepts. - You bring strong problem-solving abilities and enjoy collaborative efforts. In this role, you will have the opportunity to deepen your technical expertise while contributing to innovative projects that push the boundaries of application development.
+
+Skills tagged by freehire: ai, azure, cloud, generative-ai, llm, process-improvement, python, rag, react, sql

@@ -73,4 +73,4 @@ We are seeking an experienced Full Stack AI Engineer to deliver end-to-end produ
 
 Apply Now: https://www.careers-page.com/oxy/job/V67XXV56
 
-Skills tagged by freehire: agentic-ai, ai, api, api-design, automation, ci-cd, cloud, crewai, cursor, data-engineering, docker, embeddings, fastapi, generative-ai, git, github, github-copilot, grafana, javascript, langchain, langgraph, linux, llamaindex, llm, machine-learning, mcp, n8n, observability, openai, opentelemetry, pgvector, postgresql, prometheus, prompt-engineering, pydantic, python, react, rest, sdn, supabase, tool-calling, vector-search
+Skills tagged by freehire: agentic-ai, ai, api, api-design, automation, ci-cd, cloud, crewai, cursor, data-engineering, docker, embeddings, fastapi, generative-ai, git, github, github-copilot, grafana, javascript, langchain, langfuse, langgraph, langsmith, linux, llamaindex, llm, machine-learning, mcp, observability, openai, opentelemetry, pgvector, postgresql, prometheus, prompt-engineering, pydantic, react, rest, sdn, supabase, tool-calling, vector-search
