@@ -1,4 +1,4 @@
-# Job agent run — 2026-12-10 14:51 UTC
+# Job agent run — 2026-12-11 15:47 UTC
 
 **0 of 20** jobs scored 4+ with a passing CV today · this run: 0 evaluated, 0 qualified · run cost $0.00 · today $0.00 of $5 · stopped: morning deadline
 
