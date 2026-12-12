@@ -1,4 +1,4 @@
-# Agentic AI Engineer — Premier NX
+# AI Agent Engineer - Remote — Premier NX
 
 Posted: 2026-12-08
 Location: Nha Trang, Khanh Hoa, Vietnam · Work mode: remote
@@ -10,7 +10,7 @@ freehire page: https://freehire.me/jobs/agentic-ai-engineer-premier-nx-kbsum2cu
 **Location: Vietnam**  
 **Employment: Full-Time**  
 **Experience: 2+Years**  
-**Work Arrangement:** \[Hybrid/Remote]
+**Work Arrangement:** \[Remote]
 
 ## About Us
 
