@@ -25,4 +25,4 @@ Understanding of prompt engineering, APIs, and workflow automation.
 
 Strong analytical and problem-solving skills.
 
-Skills tagged by freehire: ai, analytics, api, automation, chatgpt, content-marketing, n8n, prompt-engineering, seo, technical-seo
+Skills tagged by freehire: ai, analytics, api, automation, chatgpt, content-marketing, n8n, prompt-engineering, seo, technical-seo, workflow-automation

@@ -62,4 +62,4 @@ We are looking for a GCP AI Engineer to design, build, and deploy production-gra
 - Working knowledge of REST APIs, webhooks, JSON, and OAuth 2.0.
 - Familiarity with Git and version control workflows.
 
-Skills tagged by freehire: ai, api, authentication, bigquery, ci-cd, cloud, cloud-run, docker, embeddings, event-driven-architecture, gcp, git, github, github-actions, iam, infrastructure-as-code, json, llm, oauth, python, rag, rest, salesforce, slack, terraform, vector-search, version-control, vertex-ai, webhooks
+Skills tagged by freehire: ai, api, authentication, bigquery, ci-cd, cloud, cloud-run, docker, docusign, embeddings, event-driven-architecture, gcp, git, github, github-actions, iam, infrastructure-as-code, json, llm, oauth, python, rag, rest, salesforce, slack, terraform, vector-search, version-control, vertex-ai, webhooks
