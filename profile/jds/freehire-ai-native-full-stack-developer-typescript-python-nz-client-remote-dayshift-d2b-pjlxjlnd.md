@@ -9,11 +9,9 @@ freehire page: https://freehire.me/jobs/ai-native-full-stack-developer-typescrip
 
 **Salary** : Php 70,000
 
-**Working Hours & Conditions** : **Aligned with New Zealand hours; Full-time Independent Contractor**
-
+**Working Hours & Conditions** : **Aligned with New Zealand hours; Full-time**, remote  
+(initial probationary / contract-to-hire Independent Contractor Arrangement period with potential conversion to permanent based on performance)  
 **Holidays** : Observing New Zealand Holidays
-
-**(Independent Contractor Arrangement )**
 
 **ABOUT THE COMPANY:**
 
@@ -21,7 +19,7 @@ Our client is developing an AI-native software and database platform to make con
 
 **ROLE OVERVIEW:**
 
-They are seeking an autonomous full-stack developer to own work across the entire development lifecycle—from database architecture and coding to testing and deployment. You will partner with the engineering team to deliver secure, dependable features while maintaining clear communication around project requirements, milestones, and roadblocks.
+They are seeking an autonomous Jr/Intermediate full-stack developer to own work across the entire development lifecycle—from database architecture and coding to testing and deployment. You will partner with the engineering team to deliver secure, dependable features while maintaining clear communication around project requirements, milestones, and roadblocks.
 
 **RESPONSIBILITIES:**
 
@@ -50,7 +48,7 @@ They are seeking an autonomous full-stack developer to own work across the entir
 - Experience writing software tests and evaluating LLM features.
 - A security-conscious approach, especially when reviewing AI-generated code.
 - Very good English and clear written and verbal communication.
-- Self-directed, organised and reliable, with no need for frequent follow-up.
+- High proactiveness—self-directed, organized, and reliable, following up on tasks and pushing work forward without needing frequent prompts
 
 ## Nice to Have
 
