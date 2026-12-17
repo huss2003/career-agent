@@ -1,6 +1,6 @@
 # Software Engineer - AI — Barclays
 
-Posted: 2026-12-10
+Posted: 2026-12-16
 Location: Pune, India · Work mode: not stated
 Apply (source): 
 freehire page: https://freehire.me/jobs/software-engineer-ai-barclays-45bt2c6i
