@@ -1,6 +1,6 @@
 # Solution Engineer — mwdn/61.005
 
-Posted: 2026-12-23
+Posted: 2026-12-24
 Location: Hyderabad, TS · Work mode: remote
 Apply (source): 
 freehire page: https://freehire.me/jobs/solution-engineer-mwdn-61-005-pk4j4pq3
