@@ -1,4 +1,4 @@
-# Full Stack Engineer — NOVEXIS Inc
+# Full Stack Engineer — NOVEXIS
 
 Posted: 2026-12-24
 Location: Bangalore Urban, Karnataka, India · Work mode: remote
