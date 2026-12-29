@@ -59,4 +59,4 @@ You will join a client pod working with engineers, domain experts and client sta
 
 \- Fully remote within India
 
-Skills tagged by freehire: agentic-ai, ai, anthropic, api, fintech, langchain, langgraph, llm, openai, production-monitoring, python, rag
+Skills tagged by freehire: agentic-ai, ai, anthropic, api, fintech, langchain, langgraph, llm, openai, production-monitoring, python, rag, underwriting

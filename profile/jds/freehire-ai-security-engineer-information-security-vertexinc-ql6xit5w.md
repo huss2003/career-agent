@@ -50,4 +50,4 @@ We're building a team of people who are passionate about making an impact for ou
 
 **Communicate with Care, Candor and Transparency** — Honest, constructive conversations make us better. Let's speak plainly about what's working and what isn't and help each other improve.
 
-Skills tagged by freehire: agentic-ai, ai, api, automation, cloud, design-patterns, llm, machine-learning, nist, owasp, python, rag, root-cause-analysis, threat-modeling, vector-databases
+Skills tagged by freehire: agentic-ai, ai, api, automation, cloud, design-patterns, llm, machine-learning, nist, owasp, python, rag, risk-management, root-cause-analysis, threat-modeling, vector-databases

@@ -1,11 +1,11 @@
-# AI Engineer — Envobyte
+# Applied AI Engineer — Envobyte
 
 Posted: 2026-12-23
 Location: Pakistan · Work mode: remote
 Apply (source): 
 freehire page: https://freehire.me/jobs/ai-engineer-envobyte-ujsaermr
 
-We are looking for an experienced AI & Backend Engineer to develop, optimize, and maintain AI-powered features across our mobile applications and backend systems. The ideal candidate should have strong expertise in prompt engineering, LLM integration, generative AI, model deployment, and backend development, with the ability to deliver scalable, reliable, and cost-efficient AI solutions.
+We are looking for an experienced **AI & Backend Engineer** to develop, optimize, and maintain AI-powered features across our mobile applications and backend systems. The ideal candidate should have strong expertise in prompt engineering, LLM integration, generative AI, model deployment, and backend development, with the ability to deliver scalable, reliable, and cost-efficient AI solutions.
 
 **Location:** Worldwide (Fully Remote)
 
@@ -46,7 +46,7 @@ We are looking for an experienced AI & Backend Engineer to develop, optimize, an
 
 - Proficiency in Python or Node.js, with working knowledge of the other.
 - Strong knowledge of prompt engineering, LLM APIs, and structured JSON outputs.
-- Experience with OpenAI, Gemini, Anthropic, or similar AI platforms.
+- Experience with Open AI, Gemini, Anthropic, or similar AI platforms.
 - Hands-on experience with PyTorch, NVIDIA GPUs, CUDA, and Hugging Face.
 - Knowledge of diffusion, super-resolution, and face restoration models.
 - Experience with OpenCV, Pillow, and AI image processing.
