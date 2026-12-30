@@ -1,6 +1,6 @@
 # AI/ML Engineer — solvative
 
-Posted: 2026-12-24
+Posted: 2026-12-28
 Location: Ahmedabad, India · Work mode: remote
 Apply (source): 
 freehire page: https://freehire.me/jobs/ai-ml-engineer-solvative-i3t6yj56
