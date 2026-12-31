@@ -14,11 +14,11 @@ To be successful as a “Software Engineer” you should have experience with:
 - Strong Java expertise: Solid coding skills, Spring Boot development, REST APIs, and microservices.
 - Practical frontend experience: Ability to independently develop React components and integrate them with backend services.
 - AI-Assisted Engineering Skills: Demonstrated experience using AI tools and prompt engineering techniques to improve development efficiency, code quality, and testing.
+- Full-stack ownership: Capability to develop, test, debug, and deliver features across the application stack.
+- Engineering fundamentals: good understanding of OOP, design principles, testing, and secure coding practices.
 
 **Desirable skillsets/good to have:**
 
-- Full-stack ownership: Capability to develop, test, debug, and deliver features across the application stack.
-- Engineering fundamentals: good understanding of OOP, design principles, testing, and secure coding practices.
 - Salesforce exposure: An additional advantage, particularly experience developing application on Salesforce platform.
 
 You may be assessed on the key critical skills relevant for success in role, such as experience with, skills to meet business requirement as well as job-specific skillsets.
