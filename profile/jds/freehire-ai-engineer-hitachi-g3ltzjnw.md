@@ -1,4 +1,4 @@
-# AI Engineer — Hitachi
+# AI Engineer — Hitachi Solutions
 
 Posted: 2026-12-28
 Location: Pune, PUNE, in · Work mode: hybrid
